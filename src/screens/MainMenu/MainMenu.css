@@ -1,0 +1,297 @@
+.main-menu {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #eaf6fd;
+  color: #101820;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.menu-header {
+  position: absolute;
+  top: 28px;
+  right: 5%;
+}
+
+.version {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8295a1;
+}
+
+/* LEFT SIDE */
+
+.menu-left {
+  width: 38%;
+  padding-left: 5%;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  margin-bottom: 42px;
+}
+
+.logo-symbol {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  height: 85px;
+  margin-bottom: 12px;
+}
+
+.logo-symbol span {
+  display: block;
+  width: 27px;
+  background: #0860ed;
+  transform: skewY(-30deg);
+}
+
+.logo-symbol span:nth-child(1) {
+  height: 45px;
+}
+
+.logo-symbol span:nth-child(2) {
+  height: 85px;
+}
+
+.logo-symbol span:nth-child(3) {
+  height: 57px;
+}
+
+.logo h1 {
+  font-size: clamp(42px, 4vw, 65px);
+  line-height: 0.85;
+  font-weight: 900;
+  letter-spacing: -3px;
+  margin: 0;
+  color: #101820;
+}
+
+.logo-subtitle {
+  margin-top: 17px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* BUTTONS */
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 360px;
+}
+
+.menu-button {
+  height: 62px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 0 25px;
+
+  border: none;
+  border-radius: 17px;
+  background: #ffffff;
+
+  color: #101820;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: left;
+
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(40, 70, 100, 0.08);
+  transition: 0.2s ease;
+}
+
+.menu-button span {
+  font-size: 23px;
+  width: 25px;
+  text-align: center;
+}
+
+.menu-button:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 20px rgba(40, 70, 100, 0.15);
+}
+
+.menu-button.primary {
+  background: #0860ed;
+  color: white;
+}
+
+.menu-button.primary:hover {
+  background: #004fd0;
+}
+
+/* RIGHT SIDE */
+
+.menu-right {
+  width: 62%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.market-network {
+  width: min(650px, 80%);
+  aspect-ratio: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.network-ring {
+  position: absolute;
+  border: 1px solid rgba(36, 105, 190, 0.12);
+  border-radius: 50%;
+}
+
+.ring-one {
+  width: 42%;
+  height: 42%;
+}
+
+.ring-two {
+  width: 67%;
+  height: 67%;
+}
+
+.ring-three {
+  width: 92%;
+  height: 92%;
+}
+
+/* CENTER */
+
+.network-center {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: #0860ed;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 15px 40px rgba(8, 96, 237, 0.2);
+  z-index: 2;
+}
+
+.network-center strong {
+  font-size: 43px;
+}
+
+.network-center span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+/* REGIONS */
+
+.market-node {
+  width: 66px;
+  height: 66px;
+  position: absolute;
+  border: 2px solid #0860ed;
+  border-radius: 50%;
+  background: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #0860ed;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+  z-index: 3;
+}
+
+.market-node strong {
+  font-size: 23px;
+}
+
+.market-node span {
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.europe {
+  top: 10%;
+  left: 39%;
+}
+
+.america {
+  right: 1%;
+  top: 45%;
+}
+
+.asia {
+  bottom: 10%;
+  left: 39%;
+}
+
+/* FOOTER */
+
+.menu-footer {
+  position: absolute;
+  bottom: 28px;
+  left: 5%;
+  right: 5%;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: #91a2ad;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .main-menu {
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 25px 80px;
+    overflow-y: auto;
+  }
+
+  .menu-left {
+    width: 100%;
+    padding: 0;
+  }
+
+  .menu-right {
+    width: 100%;
+    height: auto;
+  }
+
+  .market-network {
+    width: min(400px, 90%);
+    margin-top: 45px;
+  }
+
+  .menu-buttons {
+    max-width: none;
+  }
+
+  .logo h1 {
+    font-size: 48px;
+  }
+
+  .menu-footer {
+    font-size: 8px;
+  }
+}

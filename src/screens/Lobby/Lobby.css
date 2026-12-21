@@ -1,0 +1,202 @@
+.lobby-menu {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 48px 6%;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(
+        ellipse at top right,
+        #cfe7fc,
+        #f0f8ff 65%
+    );
+    color: #101820;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.lobby-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #cbddeb;
+}
+
+.lobby-name {
+    margin: 0;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.lobby-menu .button-back {
+    padding: 14px 28px;
+    background: #ffffff;
+    border: 1px solid #cbddeb;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #526579;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.lobby-menu .button-back:hover {
+    color: #0860ed;
+    border-color: #0860ed;
+}
+
+/* Game modes */
+
+.settings-lobby {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.settings-lobby .button {
+    min-height: 280px;
+    padding: 30px;
+    background: linear-gradient(160deg, #ffffff, #e1effc);
+    border: 1px solid #cbddeb;
+    border-radius: 24px;
+    color: #14283e;
+    font-size: 26px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 30px rgba(30, 70, 120, 0.05);
+    transition: 0.25s ease;
+}
+
+.settings-lobby .button:hover {
+    transform: translateY(-6px);
+    border-color: #0860ed;
+    box-shadow: 0 15px 40px rgba(8, 96, 237, 0.12);
+}
+
+.settings-lobby .button:focus-visible {
+    outline: 3px solid #0860ed;
+    outline-offset: 4px;
+}
+
+/* Footer */
+
+.lobby-foother {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 30px;
+    border-top: 1px solid #cbddeb;
+}
+
+.lobby-menu .button-foother {
+    padding: 20px 60px;
+    background: #0860ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.lobby-menu .button-foother:hover {
+    background: #004ed1;
+    transform: translateY(-2px);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .lobby-menu {
+        padding: 24px;
+    }
+
+    .settings-lobby {
+        grid-template-columns: 1fr;
+        padding: 30px 0;
+    }
+
+    .settings-lobby .button {
+        min-height: 140px;
+    }
+
+    .lobby-menu .button-foother {
+        width: 100%;
+    }
+}
+.settings-lobby .button.selected {
+    background: #e0edff;
+    border: 2px solid #0860ed;
+    color: #0860ed;
+    box-shadow: 0 8px 30px rgba(8, 96, 237, 0.15);
+}
+
+.settings-lobby .button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.lobby-section-title {
+    margin: 30px 0 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.mode-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #7890a8;
+}
+
+.mode-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.mode-description {
+    max-width: 240px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #64788d;
+}
+
+.button.selected .mode-label {
+    color: #0860ed;
+}
+.mode-map {
+    width: 100%;
+    max-width: 220px;
+    height: 110px;
+    object-fit: contain;
+    opacity: 0.75;
+    transition: 0.25s ease;
+}
+
+.settings-lobby .button {
+    min-height: 340px;
+    border-width: 2px;
+}
+
+.button.selected .mode-map {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.mode-description {
+    min-height: 68px;
+}
+
+.settings-lobby .button {
+    justify-content: flex-start;
+    padding: 40px 30px;
+}

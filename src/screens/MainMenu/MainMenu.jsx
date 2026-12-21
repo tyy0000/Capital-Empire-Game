@@ -1,6 +1,6 @@
 import './MainMenu.css'
 
-function MainMenu() {
+function MainMenu({onNewGame}) {
   return (
     <main className="main-menu">
 
@@ -35,7 +35,7 @@ function MainMenu() {
             Продолжить
           </button>
 
-          <button className="menu-button">
+          <button className="menu-button" onClick={onNewGame}>
             <span>＋</span>
             Новая партия
           </button>
